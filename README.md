@@ -6,21 +6,6 @@ This is a **BCA Final Year Project** that focuses on building a full-featured e-
 
 ---
 
-## 🔗 Live Preview
-
-(Add your hosted link here if available)
-
----
-
-## 👨‍💻 Team Members
-
-* Abdul Majeed
-* [Member 2]
-* [Member 3]
-* [Member 4]
-
----
-
 ## 🚀 Features
 
 ### 👤 User Features
